@@ -1,3 +1,5 @@
-This is my raytracer project. It's not complete, but you can see the screenshots of my current progress below or download+run the files yourself to play with.
+Hello!
+
+This is my journey in learning computer graphics by writing primitive functions in OpenGL. My project takes a bottom-up approach starting with simple operations such as drawing a line to more complicated ones such as modeling a three dimensional object (given an input data generated from Blender) with semi-realistic lighting using the Phong's Reflection Model. It's not complete, but you can see the screenshots of my current progress below or download+run the files yourself to play with.
 
 ![](http://i.imgur.com/5Vv7PyF.jpg)
