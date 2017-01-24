@@ -5,4 +5,4 @@ This is my journey in learning computer graphics by writing primitive functions 
 
 Below, I have an axonometric projection of a stone wall, a torus, a cube, a sphere, and a cog.
 
-![](http://i.imgur.com/5Vv7PyF.jpg)
+![](http://i.imgur.com/04G4A0F.jpg)
